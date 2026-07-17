@@ -1,0 +1,6 @@
+{
+  "name": "บัญชีงานเลี้ยงรุ่น ขส.ทบ. 2131",
+  "description": "ระบบบัญชีรายรับ-รายจ่ายสำหรับงานเลี้ยงสังสรรค์รุ่น ขส.ทบ. 2131 คำนวณสรุปผลอัตโนมัติ ส่งออก Excel สแกนสลิป/คิวอาร์ และแชร์รายงานทางไลน์กลุ่มได้ง่ายดาย",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
